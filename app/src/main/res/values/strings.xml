@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bitcoin Converter</string>
+    <string name="app_subtitle">Convierte BTC a monedas locales</string>
+    <string name="bitcoin_amount_label">Cantidad de Bitcoin</string>
+    <string name="bitcoin_price_label">Precio de 1 Bitcoin (USD)</string>
+    <string name="amount_hint">0.00000000</string>
+    <string name="price_hint">45000.00</string>
+    <string name="enter_values">Ingresa cantidad y precio</string>
+    <string name="select_currency">Selecciona la moneda de destino:</string>
+    <string name="result_title">💰 Resultado de Conversión</string>
+    <string name="select_conversion">Selecciona una conversión</string>
+    <string name="invalid_values">Por favor ingresa valores válidos</string>
+    
+    <!-- Botones de conversión -->
+    <string name="btn_dollars">🇸🇻 BTC → Dólares (El Salvador)</string>
+    <string name="btn_lempiras">🇭🇳 BTC → Lempiras (Honduras)</string>
+    <string name="btn_quetzales">🇬🇹 BTC → Quetzales (Guatemala)</string>
+    <string name="btn_cordobas">🇳🇮 BTC → Córdobas (Nicaragua)</string>
+    <string name="btn_colones">🇨🇷 BTC → Colones (Costa Rica)</string>
+    
+    <!-- Content descriptions -->
+    <string name="bitcoin_icon_description">Bitcoin Icon</string>
+</resources>

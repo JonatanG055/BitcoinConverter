@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores principales -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    
+    <!-- Colores con transparencia -->
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_15">#26FFFFFF</color>
+    <color name="white_10">#1AFFFFFF</color>
+    <color name="black_20">#33000000</color>
+    
+    <!-- Colores Bitcoin - CORREGIDOS SEGÚN FIGMA -->
+    <color name="bitcoin_orange">#F7931E</color>
+    <color name="bitcoin_orange_light">#FFB347</color>
+    
+    <!-- Colores de gradiente - ACTUALIZADOS SEGÚN FIGMA -->
+    <color name="gradient_start">#1E3C72</color>
+    <color name="gradient_end">#2A5298</color>
+    
+    <!-- Colores de banderas - SEGÚN FIGMA -->
+    <color name="flag_blue">#0047AB</color>
+    <color name="flag_honduras">#0073E6</color>
+    <color name="flag_guatemala">#4997D0</color>
+    <color name="flag_nicaragua">#0067CE</color>
+    <color name="flag_costa_rica">#CE1126</color>
+    
+    <!-- Colores Material Design -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black_material">#FF000000</color>
+    <color name="white_material">#FFFFFFFF</color>
+</resources>

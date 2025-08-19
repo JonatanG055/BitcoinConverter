@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BitcoinConverter" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/bitcoin_orange</item>
+        <item name="colorPrimaryVariant">@color/gradient_start</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/gradient_end</item>
+        <item name="colorSecondaryVariant">@color/purple_700</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+
+    <style name="Theme.BitcoinConverter" parent="Base.Theme.BitcoinConverter" />
+</resources>
